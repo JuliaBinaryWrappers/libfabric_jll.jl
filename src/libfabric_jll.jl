@@ -5,5 +5,5 @@ using Base: UUID
 import JLLWrappers
 
 JLLWrappers.@generate_main_file_header("libfabric")
-JLLWrappers.@generate_main_file("libfabric", UUID("34a9636d-b35e-590e-8a00-9f1060fb31d9"))
+JLLWrappers.@generate_main_file("libfabric", Base.UUID("34a9636d-b35e-590e-8a00-9f1060fb31d9"))
 end  # module libfabric_jll

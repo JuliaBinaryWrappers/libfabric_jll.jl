@@ -1,144 +1,144 @@
 [[libfabric]]
 arch = "aarch64"
-git-tree-sha1 = "db4ea3a30cce185325f72aa5a3588a2843f7bd66"
+git-tree-sha1 = "9c2e11b82daa05f30d4046a11e6ac58668d7a732"
 os = "macos"
 
     [[libfabric.download]]
-    sha256 = "946708240498df9f7f6527a060fcc4851534d3e7940ba315fdf3cead9defbfc4"
-    url = "https://github.com/JuliaBinaryWrappers/libfabric_jll.jl/releases/download/libfabric-v1.22.0+0/libfabric.v1.22.0.aarch64-apple-darwin.tar.gz"
+    sha256 = "351da1d68a1f6d40fe8f117acfedbb43b27a16f03f71bf22d51a6981e277e58f"
+    url = "https://github.com/JuliaBinaryWrappers/libfabric_jll.jl/releases/download/libfabric-v2.7.0+0/libfabric.v2.7.0.aarch64-apple-darwin.tar.gz"
 [[libfabric]]
 arch = "aarch64"
-git-tree-sha1 = "4cdec5af6514a4ccaced22e331bf9d2e05d51c7f"
+git-tree-sha1 = "c6ba0b9c56dc2d9a4ab94982ae491033e1e3bf13"
 libc = "glibc"
 os = "linux"
 
     [[libfabric.download]]
-    sha256 = "ac4fe647b3fd1385e28984f85b68ebc6ec25ac2bf1291b77fa8c284714aa6bbe"
-    url = "https://github.com/JuliaBinaryWrappers/libfabric_jll.jl/releases/download/libfabric-v1.22.0+0/libfabric.v1.22.0.aarch64-linux-gnu.tar.gz"
+    sha256 = "67b26f71a7c300db4b96630d31f3e202739779b5b3350d7c6964c18c52f81d0c"
+    url = "https://github.com/JuliaBinaryWrappers/libfabric_jll.jl/releases/download/libfabric-v2.7.0+0/libfabric.v2.7.0.aarch64-linux-gnu.tar.gz"
 [[libfabric]]
 arch = "aarch64"
-git-tree-sha1 = "f0dc84be3c246ef4aeb59b5567369cd71b625b0f"
+git-tree-sha1 = "42676a85e58f42c0877f9a5ba3bb7126ce6abe92"
 libc = "musl"
 os = "linux"
 
     [[libfabric.download]]
-    sha256 = "5dbf53b354cb50de843b66519e53600e204a8b1c04f0702477def0eaf5eda4e0"
-    url = "https://github.com/JuliaBinaryWrappers/libfabric_jll.jl/releases/download/libfabric-v1.22.0+0/libfabric.v1.22.0.aarch64-linux-musl.tar.gz"
+    sha256 = "809717e24eedcde0d68fec4ad1c95e07e333f25f6473d2cad36df9505936b450"
+    url = "https://github.com/JuliaBinaryWrappers/libfabric_jll.jl/releases/download/libfabric-v2.7.0+0/libfabric.v2.7.0.aarch64-linux-musl.tar.gz"
 [[libfabric]]
 arch = "aarch64"
-git-tree-sha1 = "e6fbe3a5848f23272e81230d6cfc58cb2c6d8af0"
+git-tree-sha1 = "a4f4450489bfe86a71c1beea11e82d77dfc1ee2e"
 os = "freebsd"
 
     [[libfabric.download]]
-    sha256 = "a64b62ecc823a72bcb3f7fbbe817e349f65287e9d839be2fccc58f2c2fd6069b"
-    url = "https://github.com/JuliaBinaryWrappers/libfabric_jll.jl/releases/download/libfabric-v1.22.0+0/libfabric.v1.22.0.aarch64-unknown-freebsd.tar.gz"
+    sha256 = "ec002ee4c27c65893eeff5daca984ae9e5e6b6b122881549475b47184df5936a"
+    url = "https://github.com/JuliaBinaryWrappers/libfabric_jll.jl/releases/download/libfabric-v2.7.0+0/libfabric.v2.7.0.aarch64-unknown-freebsd.tar.gz"
 [[libfabric]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "cb353d131d1ac7061b1a59c0eb61841cd7b0e258"
+git-tree-sha1 = "c00326100fe715dc0565f7cfbdc6487c96317494"
 libc = "glibc"
 os = "linux"
 
     [[libfabric.download]]
-    sha256 = "5cdc04a97f809e2ca14341e846253cfb63eb4dc2b2c23a3610e6c014e9dffd20"
-    url = "https://github.com/JuliaBinaryWrappers/libfabric_jll.jl/releases/download/libfabric-v1.22.0+0/libfabric.v1.22.0.armv6l-linux-gnueabihf.tar.gz"
+    sha256 = "a0c1892630ebf47bb6480c732e441889fa50c97c6e27227ef1c9800a506e0457"
+    url = "https://github.com/JuliaBinaryWrappers/libfabric_jll.jl/releases/download/libfabric-v2.7.0+0/libfabric.v2.7.0.armv6l-linux-gnueabihf.tar.gz"
 [[libfabric]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "6bc15cc12fa42a8a2bb99337a59884f4d8c84d77"
+git-tree-sha1 = "27ed038168f346a574ca6a1663642f9f8f712199"
 libc = "musl"
 os = "linux"
 
     [[libfabric.download]]
-    sha256 = "b47229d16ec8123c025b773e6abbe9c8e355f08b6ed753180ffe8aadf8b366a3"
-    url = "https://github.com/JuliaBinaryWrappers/libfabric_jll.jl/releases/download/libfabric-v1.22.0+0/libfabric.v1.22.0.armv6l-linux-musleabihf.tar.gz"
+    sha256 = "c344f39dfd0e36d9be8024dc76d4e69a1df336ea1df6a186861d326ee64ad3c2"
+    url = "https://github.com/JuliaBinaryWrappers/libfabric_jll.jl/releases/download/libfabric-v2.7.0+0/libfabric.v2.7.0.armv6l-linux-musleabihf.tar.gz"
 [[libfabric]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "9edc49944b022de931d8621c0343adab6db5bdf2"
+git-tree-sha1 = "7f51882950d869ff4eb5468ef4a6c22446ee2c0d"
 libc = "glibc"
 os = "linux"
 
     [[libfabric.download]]
-    sha256 = "3f76f0a447a696ee6cdb130c8f44f8e625fe8fa9daabd7fea0f60cdc2606e2f8"
-    url = "https://github.com/JuliaBinaryWrappers/libfabric_jll.jl/releases/download/libfabric-v1.22.0+0/libfabric.v1.22.0.armv7l-linux-gnueabihf.tar.gz"
+    sha256 = "1c261b0ff65ab1f90c413089a490578447ffc7393a57a8cee1854a51b3692d75"
+    url = "https://github.com/JuliaBinaryWrappers/libfabric_jll.jl/releases/download/libfabric-v2.7.0+0/libfabric.v2.7.0.armv7l-linux-gnueabihf.tar.gz"
 [[libfabric]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "ff9e7588a8692c3ea7d351ebc6000063bf27ccf0"
+git-tree-sha1 = "660af60c3abd4e0d1e5f2e9f6865c456511bc403"
 libc = "musl"
 os = "linux"
 
     [[libfabric.download]]
-    sha256 = "2a742a0ab654730ca335e2a2c7ee92e45d88afcd520b7199f8d2fb6280644f01"
-    url = "https://github.com/JuliaBinaryWrappers/libfabric_jll.jl/releases/download/libfabric-v1.22.0+0/libfabric.v1.22.0.armv7l-linux-musleabihf.tar.gz"
+    sha256 = "353c29754876670116ae9aeee4f23493e8fabadb06a5965c597fe8f6325a113c"
+    url = "https://github.com/JuliaBinaryWrappers/libfabric_jll.jl/releases/download/libfabric-v2.7.0+0/libfabric.v2.7.0.armv7l-linux-musleabihf.tar.gz"
 [[libfabric]]
 arch = "i686"
-git-tree-sha1 = "f7e25a411810ba5734c281925a02271ee106d9b6"
+git-tree-sha1 = "8c7ed29bdb8479bc14c56be036b62d16b37ad873"
 libc = "glibc"
 os = "linux"
 
     [[libfabric.download]]
-    sha256 = "55978398a5287323565154b1b98e35b4f5bdc1f809e70084b67265e82ea35981"
-    url = "https://github.com/JuliaBinaryWrappers/libfabric_jll.jl/releases/download/libfabric-v1.22.0+0/libfabric.v1.22.0.i686-linux-gnu.tar.gz"
+    sha256 = "bdbbc4b1a0079ddb32e6d3130a08dc621f70dd46278a4b844a638ee824f8b0c7"
+    url = "https://github.com/JuliaBinaryWrappers/libfabric_jll.jl/releases/download/libfabric-v2.7.0+0/libfabric.v2.7.0.i686-linux-gnu.tar.gz"
 [[libfabric]]
 arch = "i686"
-git-tree-sha1 = "1230ebb1cac9ec7658aa1a5c5a901c6407250198"
+git-tree-sha1 = "f5a97784da07ce80cd19bdf69cc2cd9280ee97e9"
 libc = "musl"
 os = "linux"
 
     [[libfabric.download]]
-    sha256 = "5a9d0f001b8425f0cc1624f7ee67c90e5bc113de8d47b7e53ae4551bfb6f587e"
-    url = "https://github.com/JuliaBinaryWrappers/libfabric_jll.jl/releases/download/libfabric-v1.22.0+0/libfabric.v1.22.0.i686-linux-musl.tar.gz"
+    sha256 = "730b1245c9b9f7f9df173b6ad103647e6ae2e0b88dd44bf2b8e9c3edae97e160"
+    url = "https://github.com/JuliaBinaryWrappers/libfabric_jll.jl/releases/download/libfabric-v2.7.0+0/libfabric.v2.7.0.i686-linux-musl.tar.gz"
 [[libfabric]]
 arch = "powerpc64le"
-git-tree-sha1 = "d596254f278bee769f06e1289c4829222666baff"
+git-tree-sha1 = "c4393d44eacfb0e295c3ddf9e73600591b2c4870"
 libc = "glibc"
 os = "linux"
 
     [[libfabric.download]]
-    sha256 = "4b09223b77d23f364eeec08314f606d2f351d72c67b2c895a1a3c5d21be92c4a"
-    url = "https://github.com/JuliaBinaryWrappers/libfabric_jll.jl/releases/download/libfabric-v1.22.0+0/libfabric.v1.22.0.powerpc64le-linux-gnu.tar.gz"
+    sha256 = "80cab36bcda541038f34757916e027b934e67961c12805fe0bc1029aa6dd0f76"
+    url = "https://github.com/JuliaBinaryWrappers/libfabric_jll.jl/releases/download/libfabric-v2.7.0+0/libfabric.v2.7.0.powerpc64le-linux-gnu.tar.gz"
 [[libfabric]]
 arch = "riscv64"
-git-tree-sha1 = "1b6671cd169e243a6c721a6b5464a14708188ee4"
+git-tree-sha1 = "bf7c7a8096adc1ba211aa78b0199f62e6267a5e8"
 libc = "glibc"
 os = "linux"
 
     [[libfabric.download]]
-    sha256 = "3a7ee5411c79247aa4574756eaf2e20e773a8d1e0f7990ae5dfaeb9b834d2930"
-    url = "https://github.com/JuliaBinaryWrappers/libfabric_jll.jl/releases/download/libfabric-v1.22.0+0/libfabric.v1.22.0.riscv64-linux-gnu.tar.gz"
+    sha256 = "c4c8af2d5f6b7c4888aa918db48fcbd8dc60c6fb79cffc4556a1f82a365c39c1"
+    url = "https://github.com/JuliaBinaryWrappers/libfabric_jll.jl/releases/download/libfabric-v2.7.0+0/libfabric.v2.7.0.riscv64-linux-gnu.tar.gz"
 [[libfabric]]
 arch = "x86_64"
-git-tree-sha1 = "67a806b9578101817ee6776d8009d6e203773423"
+git-tree-sha1 = "a5cdeb1daf6353af3b821755c16a18dd9ee3ca78"
 os = "macos"
 
     [[libfabric.download]]
-    sha256 = "0575035ea56a1973a1509179223d3b26137c337512dae813e8218609379f46e2"
-    url = "https://github.com/JuliaBinaryWrappers/libfabric_jll.jl/releases/download/libfabric-v1.22.0+0/libfabric.v1.22.0.x86_64-apple-darwin.tar.gz"
+    sha256 = "b2c10856a90ae90f8ca487c7de411df54b3382068a6dd84d7059645afc701e1f"
+    url = "https://github.com/JuliaBinaryWrappers/libfabric_jll.jl/releases/download/libfabric-v2.7.0+0/libfabric.v2.7.0.x86_64-apple-darwin.tar.gz"
 [[libfabric]]
 arch = "x86_64"
-git-tree-sha1 = "ee0f9b620ac3f3be83b23db883d17231daa7b940"
+git-tree-sha1 = "4c9a99d8c9e549d46db4a47e6ea3d579fce076de"
 libc = "glibc"
 os = "linux"
 
     [[libfabric.download]]
-    sha256 = "ab1dd210337046793c7d8e52fcfa23282c899a207c12728f0de27e494a1b35a2"
-    url = "https://github.com/JuliaBinaryWrappers/libfabric_jll.jl/releases/download/libfabric-v1.22.0+0/libfabric.v1.22.0.x86_64-linux-gnu.tar.gz"
+    sha256 = "b02e6c73bab0a9f405b418f20f7ab5d78a651089a0c6785d8f1d78c11f4dd0fc"
+    url = "https://github.com/JuliaBinaryWrappers/libfabric_jll.jl/releases/download/libfabric-v2.7.0+0/libfabric.v2.7.0.x86_64-linux-gnu.tar.gz"
 [[libfabric]]
 arch = "x86_64"
-git-tree-sha1 = "1b180c193b970b0f36ed820dbe76c8a258e97c20"
+git-tree-sha1 = "c601085961f1abccb120efe282f126ff16bce3f8"
 libc = "musl"
 os = "linux"
 
     [[libfabric.download]]
-    sha256 = "6d2f9d02330124373e37eff1f274cff19216462bcd0b99484f2971eacfddaeee"
-    url = "https://github.com/JuliaBinaryWrappers/libfabric_jll.jl/releases/download/libfabric-v1.22.0+0/libfabric.v1.22.0.x86_64-linux-musl.tar.gz"
+    sha256 = "ef0fd8279aa6b16f3c7c84182eaa7450fc143516ca94e970f020d0ca11ed451e"
+    url = "https://github.com/JuliaBinaryWrappers/libfabric_jll.jl/releases/download/libfabric-v2.7.0+0/libfabric.v2.7.0.x86_64-linux-musl.tar.gz"
 [[libfabric]]
 arch = "x86_64"
-git-tree-sha1 = "5f9e6c17efe501a0a714f021455f25e2e30b03cb"
+git-tree-sha1 = "b1487d101e3d5b46e520078bd1c072285201cb76"
 os = "freebsd"
 
     [[libfabric.download]]
-    sha256 = "7a2a57579b2c9fb9fdb4e0f7d438248a2e87523875ac0bdae8279a73193f443f"
-    url = "https://github.com/JuliaBinaryWrappers/libfabric_jll.jl/releases/download/libfabric-v1.22.0+0/libfabric.v1.22.0.x86_64-unknown-freebsd.tar.gz"
+    sha256 = "68d0ef4b1abea082c34d5789a4c49b7eb3cfb6eb45ab4012511445854881d245"
+    url = "https://github.com/JuliaBinaryWrappers/libfabric_jll.jl/releases/download/libfabric-v2.7.0+0/libfabric.v2.7.0.x86_64-unknown-freebsd.tar.gz"
